@@ -440,7 +440,6 @@ ro.camera.disableHeicUltraHDR=true
 ro.camerax.extensions.enabled=true
 ro.config.vc_call_vol_steps=8
 ro.control_privapp_permissions=enforce
-ro.cp_system_other_odex=1
 ro.crypto.volume.filenames_mode=aes-256-cts
 ro.frp.pst=/dev/block/by-name/frp
 ro.hardware.gatekeeper=trustonic
@@ -729,11 +728,7 @@ vendor.performance.frs.tz_name=vtskin-max
 vendor.powerhal.disable_iosched=1
 vendor.video.framework.thumbnail.SurfaceMode=1
 # Display / Brightness
-ro.vendor.mtk_aal_support=1
 persist.vendor.sys.pq.disp.aal.bypass=1
-vendor.display.dataspace_follow_colormode=true
-vendor.display.only_report_first_mode=1
-vendor.display.boost_RR_during_brightness_dimming=1
 
 # ADB Debugging
 ro.adb.secure=0

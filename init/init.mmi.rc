@@ -8,8 +8,8 @@ import /vendor/etc/init/hw/init.mmi.chipset.rc
 import /vendor/etc/init/hw/init.mmi.overlay.rc
 #USB rc
 import /vendor/etc/init/hw/init.mmi.usb.configfs.rc
-# Moto debugging
-import /vendor/etc/init/hw/init.mmi.debug.rc
+# Moto debugging (not present in stock firmware)
+#import /vendor/etc/init/hw/init.mmi.debug.rc
 
 on early-init && property:ro.boot.mmi.bootlog=true
     start mmi-bootlog-dmesg

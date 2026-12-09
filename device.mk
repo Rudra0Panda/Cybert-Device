@@ -10,6 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 # A/B
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/emulated_storage.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/generic_ramdisk.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/launch_with_vendor_ramdisk.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/vabc_features.mk)
 
 PRODUCT_PACKAGES += \
     update_engine \
@@ -23,10 +27,20 @@ PRODUCT_PACKAGES += \
 # API levels
 PRODUCT_SHIPPING_API_LEVEL := 35
 
-# fastbootd
+# HIDL (required by init.mt6897.rc wait_for_prop hwservicemanager.ready)
+PRODUCT_HIDL_ENABLED := true
+
+# fastbootd & recovery
 PRODUCT_PACKAGES += \
+    android.hardware.boot-service.default_recovery \
     android.hardware.fastboot@1.1-impl-mock \
-    fastbootd
+    android.hardware.health-service.example_recovery \
+    e2fsck.vendor_ramdisk \
+    fastbootd \
+    fsck.f2fs.vendor_ramdisk \
+    linker.vendor_ramdisk \
+    resize2fs.vendor_ramdisk \
+    tune2fs.vendor_ramdisk
 
 # Kernel
 PRODUCT_ENABLE_UFFD_GC := true
@@ -123,6 +137,59 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/felica_docomo/mfs.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/mfs.cfg \
     $(DEVICE_PATH)/configs/media/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles.xml \
     $(DEVICE_PATH)/configs/media/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml
+
+# Permissions
+PRODUCT_COPY_FILES += $(foreach f,\
+    android.hardware.bluetooth.xml \
+    android.hardware.bluetooth_le.xml \
+    android.hardware.camera.concurrent.xml \
+    android.hardware.camera.flash-autofocus.xml \
+    android.hardware.camera.front.xml \
+    android.hardware.camera.full.xml \
+    android.hardware.camera.raw.xml \
+    android.hardware.fingerprint.xml \
+    android.hardware.hardware_keystore.xml \
+    android.hardware.keystore.app_attest_key.xml \
+    android.hardware.location.gps.xml \
+    android.hardware.nfc.hce.xml \
+    android.hardware.nfc.hcef.xml \
+    android.hardware.nfc.uicc.xml \
+    android.hardware.nfc.xml \
+    android.hardware.opengles.aep.xml \
+    android.hardware.se.omapi.uicc.xml \
+    android.hardware.sensor.accelerometer.xml \
+    android.hardware.sensor.compass.xml \
+    android.hardware.sensor.dynamic.head_tracker.xml \
+    android.hardware.sensor.gyroscope.xml \
+    android.hardware.sensor.light.xml \
+    android.hardware.sensor.proximity.xml \
+    android.hardware.sensor.stepcounter.xml \
+    android.hardware.sensor.stepdetector.xml \
+    android.hardware.telephony.gsm.xml \
+    android.hardware.telephony.ims.xml \
+    android.hardware.touchscreen.multitouch.jazzhand.xml \
+    android.hardware.usb.accessory.xml \
+    android.hardware.usb.host.xml \
+    android.hardware.vulkan.compute-0.xml \
+    android.hardware.vulkan.level-1.xml \
+    android.hardware.vulkan.version-1_3.xml \
+    android.hardware.wifi.direct.xml \
+    android.hardware.wifi.passpoint.xml \
+    android.hardware.wifi.xml \
+    android.software.device_id_attestation.xml \
+    android.software.ipsec_tunnels.xml \
+    android.software.midi.xml \
+    android.software.opengles.deqp.level-2023-03-01.xml \
+    android.software.sip.voip.xml \
+    android.software.verified_boot.xml \
+    android.software.vulkan.deqp.level-2023-03-01.xml,\
+    $(if $(wildcard frameworks/native/data/etc/$(f)),frameworks/native/data/etc/$(f):$(TARGET_COPY_OUT_VENDOR)/etc/permissions/$(f)))
+
+PRODUCT_COPY_FILES += $(foreach f,\
+    android.hardware.telephony.euicc.xml \
+    android.hardware.telephony.euicc.mep.xml \
+    android.hardware.telephony.ims.singlereg.xml,\
+    $(if $(wildcard frameworks/native/data/etc/$(f)),frameworks/native/data/etc/$(f):$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/$(f)))
 
 PRODUCT_VENDOR_LINKER_CONFIG_FRAGMENTS += \
     $(DEVICE_PATH)/configs/linker.config.json

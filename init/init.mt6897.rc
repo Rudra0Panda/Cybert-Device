@@ -6,8 +6,9 @@ import /vendor/etc/init/hw/init.project.rc
 import /system_ext/etc/init/hw/init.aee.rc
 import /FWUpgradeInit.rc
 import /vendor/etc/init/hw/init.aee.rc
-import ${ro.vendor.rc}init.volte.rc
-import ${ro.vendor.rc}init.mal.rc
+# Not present in stock vendor/system_ext firmware
+#import ${ro.vendor.rc}init.volte.rc
+#import ${ro.vendor.rc}init.mal.rc
 import ${ro.vendor.rc}${ro.vendor.init.sensor.rc}
 import ${ro.vendor.rc}init.cgroup.rc
 import /vendor/etc/init/hw/init.mmi.rc
