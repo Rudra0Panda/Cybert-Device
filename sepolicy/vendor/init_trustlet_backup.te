@@ -1,0 +1,13 @@
+allow init_trustlet_backup init:unix_stream_socket connectto;
+allow init_trustlet_backup init_trustlet_backup_exec:file { read getattr map execute open entrypoint };
+allow init_trustlet_backup kmsg_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow init_trustlet_backup mnt_vendor_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow init_trustlet_backup mnt_vendor_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow init_trustlet_backup mnt_vendor_trustlet_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow init_trustlet_backup mnt_vendor_trustlet_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow init_trustlet_backup property_socket:sock_file write;
+allow init_trustlet_backup vendor_file:file execute_no_trans;
+allow init_trustlet_backup vendor_mot_tl_bak_prop:file { read getattr map open };
+allow init_trustlet_backup vendor_mot_tl_bak_prop:property_service set;
+allow init_trustlet_backup vendor_shell_exec:file { ioctl read getattr lock map open watch watch_reads };
+allow init_trustlet_backup vendor_toolbox_exec:file execute_no_trans;

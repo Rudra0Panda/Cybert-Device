@@ -1,0 +1,14 @@
+allow kisd block_device:dir search;
+allow kisd dkb_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd dkb_block_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd kb_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd kb_block_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd key_install_data_file:dir { write lock open add_name remove_name search };
+allow kisd key_install_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow kisd kisd_exec:file { read getattr map execute open entrypoint };
+allow kisd mtd_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd mtd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow kisd mtd_device:dir search;
+allow kisd provision_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow kisd provision_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow kisd tee_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

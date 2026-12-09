@@ -1,0 +1,15 @@
+allow moto_devicemanagement_app appdomain:memfd_file { read write getattr map execute };
+allow moto_devicemanagement_app appdomain_tmpfs:file { read write getattr map execute };
+allow moto_devicemanagement_app channel_id_prop:file { read getattr map open };
+allow moto_devicemanagement_app channel_id_prop:property_service set;
+allow moto_devicemanagement_app enterprise_edition_prop:file { read getattr map open };
+allow moto_devicemanagement_app enterprise_edition_prop:property_service set;
+allow moto_devicemanagement_app fb_partner_id_prop:file { read getattr map open };
+allow moto_devicemanagement_app fb_partner_id_prop:property_service set;
+allow moto_devicemanagement_app init:unix_stream_socket connectto;
+allow moto_devicemanagement_app moto_ota_prop:file { read getattr map open };
+allow moto_devicemanagement_app property_socket:sock_file write;
+allow moto_devicemanagement_app thirdparty_persist_prop:file { read getattr map open };
+allow moto_devicemanagement_app thirdparty_persist_prop:property_service set;
+allow moto_devicemanagement_app thirdparty_prop:file { read getattr map open };
+allow moto_devicemanagement_app thirdparty_prop:property_service set;

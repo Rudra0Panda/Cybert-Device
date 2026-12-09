@@ -1,0 +1,8 @@
+allow volte_clientapi_ua debugfs_tracing:file { write lock append map open };
+allow volte_clientapi_ua hwservicemanager_prop:file { read getattr map open };
+allow volte_clientapi_ua platform_app:binder { call transfer };
+allow volte_clientapi_ua platform_app:fd use;
+allow volte_clientapi_ua servicemanager:binder { call transfer };
+allow volte_clientapi_ua system_app:binder { call transfer };
+allow volte_clientapi_ua system_app:fd use;
+allow volte_clientapi_ua volte_clientapi_ua_exec:file { read getattr map execute open entrypoint };

@@ -1,0 +1,8 @@
+allow ueventd m_acc_misc_device:chr_file { relabelfrom relabelto };
+allow ueventd m_mag_misc_device:chr_file { relabelfrom relabelto };
+allow ueventd platform_app:fd use;
+allow ueventd proc_net:file { ioctl read getattr lock map open watch watch_reads };
+allow ueventd sysfs_md32:file { write lock append map open };
+allow ueventd sysfs_scp:file { write lock append map open };
+allow ueventd sysfs_sspm:file { write lock append map open };
+allow ueventd tmpfs:lnk_file { ioctl read getattr lock map open watch watch_reads };

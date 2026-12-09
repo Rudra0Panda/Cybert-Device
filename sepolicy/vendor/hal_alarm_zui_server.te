@@ -1,0 +1,8 @@
+allow hal_alarm_zui_server hal_alarm_zui_aidl_service:service_manager { add find };
+allow hal_alarm_zui_server hal_alarm_zui_client:binder transfer;
+allow hal_alarm_zui_server hal_alarm_zui_client:binder { call transfer };
+allow hal_alarm_zui_server hal_alarm_zui_client:fd use;
+allow hal_alarm_zui_server hal_alarm_zui_hwservice:hwservice_manager { add find };
+allow hal_alarm_zui_server hidl_base_hwservice:hwservice_manager add;
+allow hal_alarm_zui_server servicemanager:binder { call transfer };
+allow hal_alarm_zui_server servicemanager:fd use;

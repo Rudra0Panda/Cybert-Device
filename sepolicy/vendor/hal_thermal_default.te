@@ -1,0 +1,8 @@
+allow hal_thermal_default proc_mtktz:dir search;
+allow hal_thermal_default proc_mtktz:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_thermal_default proc_stat:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_thermal_default self:netlink_kobject_uevent_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow hal_thermal_default sysfs_therm:dir search;
+allow hal_thermal_default sysfs_therm:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_thermal_default thermal_hal_socket:dir { ioctl read write getattr setattr lock open watch watch_reads add_name remove_name search };
+allow hal_thermal_default thermal_hal_socket:sock_file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };

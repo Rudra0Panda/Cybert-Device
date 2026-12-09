@@ -1,0 +1,49 @@
+type aal, binderservicedomain, coredomain, domain;
+type adaptivemmd, coredomain, domain;
+type app_dbi, coredomain, domain;
+type attiqi_app, bluetoothdomain, coredomain, domain, mlstrustedsubject, moto_privileged_domain, netdomain;
+app_domain(attiqi_app)
+type audio_vendor_parameter_parser, binderservicedomain, coredomain, domain;
+type batterywarning, coredomain, domain;
+type debug_loggerui_app, coredomain, domain, mlstrustedsubject, moto_privileged_domain, netdomain;
+app_domain(debug_loggerui_app)
+type emsensor_app, coredomain, domain, hal_mtk_em_client, halclientdomain;
+app_domain(emsensor_app)
+type hal_mot_tcmd_aidl_default, coredomain, domain, hal_mot_tcmd_aidl, hal_mot_tcmd_aidl_server, halserverdomain, moto_protected_hal_domain;
+type hal_mottcmd_default, coredomain, domain, hal_mottcmd, hal_mottcmd_server, halserverdomain, moto_protected_hal_domain;
+type ipod, binderservicedomain, coredomain, domain;
+type kpoc_rtc_reboot, coredomain, domain;
+type lbs_dbg_ext, coredomain, domain;
+type mmi_bootlog, coredomain, domain;
+type mmi_system_tuning, coredomain, domain, moto_privileged_domain;
+type mmp, coredomain, domain;
+type moto_clockface_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_clockface_app)
+type moto_cqa_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_cqa_app)
+type moto_devicemanagement_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_devicemanagement_app)
+type moto_dolby_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_dolby_app)
+type moto_pkb_service_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_pkb_service_app)
+type moto_secure_vault_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_secure_vault_app)
+type moto_setup_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_setup_app)
+type moto_think_uem_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_think_uem_app)
+type perfmonitornative, coredomain, domain;
+type reboot, coredomain, domain;
+type resize, coredomain, domain;
+type rpmb_dev_system, coredomain, domain;
+type setupshutdown, coredomain, domain;
+type smartplatformserver, binderservicedomain, coredomain, domain, hal_allocator_client, hal_codec2_client, hal_graphics_allocator_client, hal_omx_client, halclientdomain, mlstrustedsubject;
+type storageproxyd_system, coredomain, domain, unconstrained_vsock_violators;
+type tcmd_system, coredomain, domain;
+type teed_app, binderservicedomain, coredomain, domain, hal_allocator_client, hal_tee_client, halclientdomain;
+app_domain(teed_app)
+type trusty_security_vm_launcher, coredomain, domain;
+type trusty_security_vm_launcher_early_virtmgr, coredomain, domain, early_virtmgr_domain, hal_secretkeeper_client, halclientdomain;
+type trusty_security_vm_launcher_early_virtmgr_crosvm, coredomain, crosvm_domain, domain;
+type userdata_setup_recovery, coredomain, domain;

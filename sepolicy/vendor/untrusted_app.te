@@ -1,0 +1,9 @@
+allow untrusted_app fuseblk:dir search;
+allow untrusted_app fuseblk:file { ioctl read write getattr lock append map open watch watch_reads };
+allow untrusted_app mediaserver:dir search;
+allow untrusted_app mtk_hal_neuralnetworks:binder transfer;
+allow untrusted_app mtk_hal_neuralnetworks:binder { call transfer };
+allow untrusted_app proc_mtktz:dir search;
+allow untrusted_app proc_mtktz:file { ioctl read getattr lock map open watch watch_reads };
+allow untrusted_app radio:unix_stream_socket connectto;
+allow untrusted_app vtservice:dir search;

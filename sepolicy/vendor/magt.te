@@ -1,0 +1,15 @@
+allow magt cgroup:file { ioctl read getattr lock map open watch watch_reads };
+allow magt gpu_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow magt proc_ged:file { ioctl read getattr lock map open watch watch_reads };
+allow magt proc_meminfo:file { ioctl read getattr lock map open watch watch_reads };
+allow magt proc_perfmgr:dir search;
+allow magt proc_perfmgr:file { ioctl read getattr lock map open watch watch_reads };
+allow magt sysfs_fpsgo:dir search;
+allow magt sysfs_fpsgo:file { ioctl read getattr lock map open watch watch_reads };
+allow magt sysfs_ged:dir search;
+allow magt sysfs_ged:file { ioctl read getattr lock map open watch watch_reads };
+allow magt sysfs_mtk_fpsgo:dir search;
+allow magt sysfs_mtk_fpsgo:file { write getattr lock append map open };
+allow magt sysfs_perfmgr:dir search;
+allow magt sysfs_perfmgr:file { ioctl read getattr lock map open watch watch_reads };
+allow magt vendor_mtk_magt_prop:file { read getattr map open };

@@ -1,0 +1,9 @@
+allow wlan_assistant init:unix_stream_socket connectto;
+allow wlan_assistant mnt_vendor_file:dir search;
+allow wlan_assistant nvdata_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow wlan_assistant nvdata_file:file { ioctl read getattr lock map open watch watch_reads };
+allow wlan_assistant property_socket:sock_file write;
+allow wlan_assistant vendor_mtk_nvram_ready_prop:file { read getattr map open };
+allow wlan_assistant vendor_mtk_nvram_ready_prop:property_service set;
+allow wlan_assistant wlan_assistant_exec:file { read getattr map execute open entrypoint };
+allow wlan_assistant wmtWifi_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

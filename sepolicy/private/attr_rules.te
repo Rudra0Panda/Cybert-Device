@@ -1,0 +1,1 @@
+allow { file_type -system_file_type -postinstall_file } camera_cfa_prop:file { read getattr map open };

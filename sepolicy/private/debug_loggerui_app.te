@@ -1,0 +1,11 @@
+allow debug_loggerui_app app_api_service:service_manager find;
+allow debug_loggerui_app appdomain:memfd_file { read write getattr map execute };
+allow debug_loggerui_app appdomain_tmpfs:file { read write getattr map execute };
+allow debug_loggerui_app debuglog_data_file:dir search;
+allow debug_loggerui_app debuglog_data_file:file { ioctl read write create getattr setattr lock append unlink rename open watch watch_reads };
+allow debug_loggerui_app emdlogger:unix_stream_socket connectto;
+allow debug_loggerui_app gpuservice:binder { call transfer };
+allow debug_loggerui_app gpuservice:fd use;
+allow debug_loggerui_app system_mtk_debug_mdlogger_prop:file { read getattr map open };
+allow debug_loggerui_app system_mtk_debug_mtklog_prop:file { read getattr map open };
+allow debug_loggerui_app system_mtk_mobile_log_prop:file { read getattr map open };

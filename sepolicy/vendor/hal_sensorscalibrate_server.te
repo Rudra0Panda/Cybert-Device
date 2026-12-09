@@ -1,0 +1,8 @@
+allow hal_sensorscalibrate_server hal_sensorscalibrate_client:binder transfer;
+allow hal_sensorscalibrate_server hal_sensorscalibrate_client:binder { call transfer };
+allow hal_sensorscalibrate_server hal_sensorscalibrate_client:fd use;
+allow hal_sensorscalibrate_server hal_sensorscalibrate_hwservice:hwservice_manager { add find };
+allow hal_sensorscalibrate_server hal_sensorscalibrate_service:service_manager { add find };
+allow hal_sensorscalibrate_server hidl_base_hwservice:hwservice_manager add;
+allow hal_sensorscalibrate_server servicemanager:binder { call transfer };
+allow hal_sensorscalibrate_server servicemanager:fd use;

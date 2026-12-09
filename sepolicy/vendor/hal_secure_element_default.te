@@ -1,0 +1,12 @@
+allow hal_secure_element_default init:unix_stream_socket connectto;
+allow hal_secure_element_default persist_ese_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_secure_element_default persist_ese_file:file { ioctl read write create getattr setattr lock append map unlink open watch watch_reads };
+allow hal_secure_element_default powerctl_prop:file { read getattr map open };
+allow hal_secure_element_default powerctl_prop:property_service set;
+allow hal_secure_element_default property_socket:sock_file write;
+allow hal_secure_element_default st21nfc_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_secure_element_default st54spi_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_secure_element_default vendor_mot_hw_prop:file { read getattr map open };
+allow hal_secure_element_default vendor_mot_hw_prop:property_service set;
+allow hal_secure_element_default vendor_mot_tcmd_prop:file { read getattr map open };
+allow hal_secure_element_default vendor_mot_tcmd_prop:property_service set;

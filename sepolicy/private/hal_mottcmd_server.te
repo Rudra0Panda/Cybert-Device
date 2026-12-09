@@ -1,0 +1,14 @@
+allow hal_mottcmd_server hal_mottcmd_client:binder transfer;
+allow hal_mottcmd_server hal_mottcmd_client:binder { call transfer };
+allow hal_mottcmd_server hal_mottcmd_client:fd use;
+allow hal_mottcmd_server hal_mottcmd_hwservice:hwservice_manager { add find };
+allow hal_mottcmd_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mottcmd_server mnt_product_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_mottcmd_server mnt_product_file:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_mottcmd_server persist_apex:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_mottcmd_server persist_apex:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow hal_mottcmd_server persist_dm_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_mottcmd_server persist_elabel_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_mottcmd_server persist_elabel_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow hal_mottcmd_server persist_lifetime_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_mottcmd_server persist_lifetime_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };

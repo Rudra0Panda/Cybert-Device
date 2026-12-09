@@ -1,0 +1,14 @@
+type moto_ai_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_ai_app)
+type moto_audiorecorder_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_audiorecorder_app)
+type moto_smartconnect_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_smartconnect_app)
+type moto_spaces_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_spaces_app)
+type moto_tfrsu_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_tfrsu_app)
+type moto_tmo_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(moto_tmo_app)
+type zui_sdac_app, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+app_domain(zui_sdac_app)

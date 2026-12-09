@@ -1,0 +1,15 @@
+allow dmc_core ctl_start_prop:file { read getattr map open };
+allow dmc_core ctl_start_prop:property_service set;
+allow dmc_core ctl_stop_prop:file { read getattr map open };
+allow dmc_core ctl_stop_prop:property_service set;
+allow dmc_core dmc_core_exec:file { read getattr map execute open entrypoint };
+allow dmc_core init:unix_stream_socket connectto;
+allow dmc_core md_monitor_vendor_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow dmc_core md_monitor_vendor_file:file { ioctl read getattr lock map open watch watch_reads };
+allow dmc_core property_socket:sock_file write;
+allow dmc_core servicemanager:binder { call transfer };
+allow dmc_core servicemanager:fd use;
+allow dmc_core system_mtk_init_svc_md_monitor_prop:file { read getattr map open };
+allow dmc_core system_mtk_pkm_init_prop:file { read getattr map open };
+allow dmc_core vendor_mtk_dmc_prop:file { read getattr map open };
+allow dmc_core vendor_mtk_dmc_prop:property_service set;

@@ -1,0 +1,12 @@
+allow netutils_wrapper devpts:chr_file { ioctl read write getattr };
+allow netutils_wrapper ipsec_mon:fd use;
+allow netutils_wrapper ipsec_mon:netlink_route_socket { read write };
+allow netutils_wrapper ipsec_mon:netlink_xfrm_socket { read write };
+allow netutils_wrapper mtk_wwan_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow netutils_wrapper netdagent:fd use;
+allow netutils_wrapper netdagent:process sigchld;
+allow netutils_wrapper netdagent:unix_stream_socket { read write };
+allow netutils_wrapper rild:fd use;
+allow netutils_wrapper rild:fifo_file { ioctl read write getattr lock append map open watch watch_reads };
+allow netutils_wrapper rild:unix_stream_socket { read write };
+allow netutils_wrapper wo_ipsec:process sigchld;

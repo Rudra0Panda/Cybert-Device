@@ -1,0 +1,8 @@
+allow priv_app drm_service_config_prop:file { read getattr map open };
+allow priv_app hal_allocator:memfd_file { read write getattr map };
+allow priv_app hal_mtk_pq:memfd_file { read write getattr map };
+allow priv_app hal_telephony:memfd_file { read write getattr map };
+allow priv_app mtk_radio_service:service_manager find;
+allow priv_app radio_data_file:file map;
+allow priv_app system_app_data_file:file { read write };
+allow priv_app system_mtk_cta_set_prop:file { read getattr map open };

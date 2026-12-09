@@ -1,0 +1,15 @@
+allow muxreport ccci_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow muxreport devpts:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow muxreport eemcs_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow muxreport emd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow muxreport init:unix_stream_socket connectto;
+allow muxreport mtk_wwan_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow muxreport muxreport_exec:file { read getattr map execute open entrypoint };
+allow muxreport property_socket:sock_file write;
+allow muxreport sysfs_ccci:dir search;
+allow muxreport sysfs_ccci:file { ioctl read getattr lock map open watch watch_reads };
+allow muxreport vendor_mtk_radio_prop:file { read getattr map open };
+allow muxreport vendor_mtk_radio_prop:property_service set;
+allow muxreport vendor_mtk_ril_mux_report_case_prop:file { read getattr map open };
+allow muxreport vendor_mtk_ril_mux_report_case_prop:property_service set;
+allow muxreport vendor_mtk_tel_switch_prop:file { read getattr map open };

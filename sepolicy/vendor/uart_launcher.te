@@ -1,0 +1,9 @@
+allow uart_launcher init:unix_stream_socket connectto;
+allow uart_launcher proc_stpbt:dir search;
+allow uart_launcher proc_stpbt:file { ioctl read getattr lock map open watch watch_reads };
+allow uart_launcher property_socket:sock_file write;
+allow uart_launcher stpbt_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow uart_launcher ttyS_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow uart_launcher uart_launcher_exec:file { read getattr map execute open entrypoint };
+allow uart_launcher vendor_mtk_wmt_prop:file { read getattr map open };
+allow uart_launcher vendor_mtk_wmt_prop:property_service set;

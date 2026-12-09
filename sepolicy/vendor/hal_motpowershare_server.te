@@ -1,0 +1,14 @@
+allow hal_motpowershare_server hal_motpowershare_aidl_service:service_manager { add find };
+allow hal_motpowershare_server hal_motpowershare_client:binder transfer;
+allow hal_motpowershare_server hal_motpowershare_client:binder { call transfer };
+allow hal_motpowershare_server hal_motpowershare_client:fd use;
+allow hal_motpowershare_server hal_motpowershare_hwservice:hwservice_manager { add find };
+allow hal_motpowershare_server hidl_base_hwservice:hwservice_manager add;
+allow hal_motpowershare_server servicemanager:binder { call transfer };
+allow hal_motpowershare_server servicemanager:fd use;
+allow hal_motpowershare_server sysfs_batteryinfo:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_motpowershare_server sysfs_batteryinfo:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_motpowershare_server sysfs_wls_dev:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_motpowershare_server sysfs_wls_dev:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_motpowershare_server vendor_sysfs_battery_supply:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_motpowershare_server vendor_sysfs_battery_supply:file { ioctl read write getattr lock append map open watch watch_reads };

@@ -1,0 +1,9 @@
+allow mdi_redirector apex_info_file:file { ioctl read getattr lock map open watch watch_reads };
+allow mdi_redirector fwmarkd_socket:sock_file write;
+allow mdi_redirector hal_mtk_dmc:memfd_file { read write getattr map };
+allow mdi_redirector mdi_redirector_exec:file { read getattr map execute open entrypoint };
+allow mdi_redirector netd:unix_stream_socket connectto;
+allow mdi_redirector node:tcp_socket node_bind;
+allow mdi_redirector port:tcp_socket name_bind;
+allow mdi_redirector self:tcp_socket { ioctl read write create getattr setattr lock append map bind connect listen accept getopt setopt shutdown };
+allow mdi_redirector self:udp_socket { ioctl read write create getattr setattr lock append map bind connect listen accept getopt setopt shutdown };

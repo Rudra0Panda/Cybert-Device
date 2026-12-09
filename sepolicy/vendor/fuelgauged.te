@@ -1,0 +1,15 @@
+allow fuelgauged fuelgauged_exec:file { read getattr map execute open entrypoint };
+allow fuelgauged input_device:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow fuelgauged input_device:file { ioctl read getattr lock map open watch watch_reads };
+allow fuelgauged kernel:system module_request;
+allow fuelgauged kmsg_device:chr_file { write lock append map open };
+allow fuelgauged mnt_vendor_file:dir search;
+allow fuelgauged mtk-adc-cali_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fuelgauged nvcfg_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow fuelgauged nvcfg_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow fuelgauged self:capability { chown fsetid };
+allow fuelgauged self:netlink_route_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown nlmsg_read nlmsg_write };
+allow fuelgauged self:netlink_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow fuelgauged sysfs_batteryinfo:dir { ioctl read getattr lock open watch watch_reads search };
+allow fuelgauged sysfs_batteryinfo:file { ioctl read getattr lock map open watch watch_reads };
+allow fuelgauged sysfs_batteryinfo:lnk_file { ioctl read getattr lock map open watch watch_reads };

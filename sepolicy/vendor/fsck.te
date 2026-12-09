@@ -1,0 +1,10 @@
+allow fsck nvcfg_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck nvdata_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck odm_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck oem_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck persist_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck prdpersist_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck protect1_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck protect2_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow fsck sysfs_fs_ext4_features:dir search;
+allow fsck trustlet_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };

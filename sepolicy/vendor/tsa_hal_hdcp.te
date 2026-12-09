@@ -1,0 +1,9 @@
+allow tsa_hal_hdcp mnt_vendor_file:dir { getattr search };
+allow tsa_hal_hdcp mobicore_user_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow tsa_hal_hdcp mobicore_vendor_file:file lock;
+allow tsa_hal_hdcp mtk_hal_c2:fd use;
+allow tsa_hal_hdcp persist_data_file:dir search;
+allow tsa_hal_hdcp persist_data_file:file { ioctl read write getattr lock append map open watch watch_reads };
+allow tsa_hal_hdcp tsa_hal_hdcp_exec:file { read getattr map execute open entrypoint };
+allow tsa_hal_hdcp vndbinder_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow tsa_hal_hdcp vndservicemanager:binder { call transfer };

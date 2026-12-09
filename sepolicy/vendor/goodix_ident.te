@@ -1,0 +1,11 @@
+allow goodix_ident goodix_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow goodix_ident goodix_ident_exec:file { read getattr map execute open entrypoint };
+allow goodix_ident init:unix_stream_socket connectto;
+allow goodix_ident init_fingerprint:fd use;
+allow goodix_ident init_fingerprint:process sigchld;
+allow goodix_ident ion_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow goodix_ident property_socket:sock_file write;
+allow goodix_ident tee_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow goodix_ident uhid_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow goodix_ident vendor_mot_fingerprint_prop:file { read getattr map open };
+allow goodix_ident vendor_mot_fingerprint_prop:property_service set;

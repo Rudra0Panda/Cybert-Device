@@ -1,0 +1,9 @@
+allow hal_motsarwifi_default dumpstate:fd use;
+allow hal_motsarwifi_default dumpstate:fifo_file write;
+allow hal_motsarwifi_default hal_motsarwifi_default_exec:file { read getattr map execute open entrypoint };
+allow hal_motsarwifi_default hal_motsarwifi_service:service_manager { add find };
+allow hal_motsarwifi_default moto_sar_app:binder transfer;
+allow hal_motsarwifi_default platform_app:binder transfer;
+allow hal_motsarwifi_default self:udp_socket { ioctl create };
+allow hal_motsarwifi_default servicemanager:binder { call transfer };
+allow hal_motsarwifi_default servicemanager:fd use;

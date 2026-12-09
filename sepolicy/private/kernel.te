@@ -1,0 +1,8 @@
+allow kernel coredump:process transition;
+allow kernel coredump:process { siginh rlimitinh };
+allow kernel coredump_exec:file { read getattr map execute open };
+allow kernel reboot:process transition;
+allow kernel reboot:process { siginh rlimitinh };
+allow kernel reboot_exec:file { read getattr map execute open };
+dontaudit kernel coredump:process noatsecure;
+dontaudit kernel reboot:process noatsecure;

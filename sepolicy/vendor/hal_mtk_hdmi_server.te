@@ -1,0 +1,8 @@
+allow hal_mtk_hdmi_server hal_mtk_hdmi_client:binder transfer;
+allow hal_mtk_hdmi_server hal_mtk_hdmi_client:binder { call transfer };
+allow hal_mtk_hdmi_server hal_mtk_hdmi_client:fd use;
+allow hal_mtk_hdmi_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mtk_hdmi_server mtk_hal_hdmi_hwservice:hwservice_manager { add find };
+allow hal_mtk_hdmi_server mtk_hal_hdmi_service:service_manager { add find };
+allow hal_mtk_hdmi_server servicemanager:binder { call transfer };
+allow hal_mtk_hdmi_server servicemanager:fd use;

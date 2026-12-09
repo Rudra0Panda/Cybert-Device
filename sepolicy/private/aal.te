@@ -1,0 +1,14 @@
+allow aal aal_exec:file { read getattr map execute open entrypoint };
+allow aal aal_service:service_manager add;
+allow aal binderservicedomain:binder { call transfer };
+allow aal binderservicedomain:fd use;
+allow aal graphics_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow aal graphics_device:dir search;
+allow aal init:unix_stream_socket connectto;
+allow aal permission_service:service_manager find;
+allow aal property_socket:sock_file write;
+allow aal sensorservice_service:service_manager find;
+allow aal servicemanager:binder { call transfer };
+allow aal system_mtk_aal_prop:file { read getattr map open };
+allow aal system_mtk_aal_prop:property_service set;
+allow aal system_server:unix_stream_socket { read write };

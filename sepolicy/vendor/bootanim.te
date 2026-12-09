@@ -1,0 +1,17 @@
+allow bootanim debugfs_ion:dir search;
+allow bootanim dri_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow bootanim gpu_device:dir search;
+allow bootanim mediaserver:binder transfer;
+allow bootanim mediaserver:binder { call transfer };
+allow bootanim mediaserver:fd use;
+allow bootanim mediaserver_service:service_manager find;
+allow bootanim oemfs:lnk_file read;
+allow bootanim proc_bootinfo:file { ioctl read getattr lock map open watch watch_reads };
+allow bootanim proc_ged:file { ioctl read write getattr lock append map open watch watch_reads };
+allow bootanim proc_perfmgr:dir { ioctl read getattr lock open watch watch_reads search };
+allow bootanim proc_perfmgr:file { ioctl read getattr lock map open watch watch_reads };
+allow bootanim qemu_pipe_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow bootanim system_prop:file { read getattr map open };
+allow bootanim system_prop:property_service set;
+allow bootanim vendor_mot_hw_prop:file { read getattr map open };
+allow bootanim vendor_mtk_mbrain_support_prop:file { read getattr map open };

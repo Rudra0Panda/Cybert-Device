@@ -1,0 +1,10 @@
+allow mtk_hal_hdmi fwk_sensor_hwservice:hwservice_manager find;
+allow mtk_hal_hdmi graphics_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_hdmi init:unix_stream_socket connectto;
+allow mtk_hal_hdmi mtk_hal_hdmi_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_hdmi property_socket:sock_file write;
+allow mtk_hal_hdmi self:netlink_kobject_uevent_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow mtk_hal_hdmi servicemanager:binder { call transfer };
+allow mtk_hal_hdmi tee_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow mtk_hal_hdmi vendor_mtk_hdmi_prop:file { read getattr map open };
+allow mtk_hal_hdmi vendor_mtk_hdmi_prop:property_service set;

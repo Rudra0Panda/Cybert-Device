@@ -1,0 +1,16 @@
+allow untrusted_app_25 mobicore_vendor_file:dir search;
+allow untrusted_app_25 mtk_hal_neuralnetworks:binder transfer;
+allow untrusted_app_25 proc_mtktz:dir search;
+allow untrusted_app_25 proc_mtktz:file { ioctl read getattr lock map open watch watch_reads };
+allow untrusted_app_25 proc_net:file { ioctl read getattr lock map open watch watch_reads };
+allow untrusted_app_25 proc_thermal:dir search;
+allow untrusted_app_25 proc_thermal:file { ioctl read getattr lock map open watch watch_reads };
+allow untrusted_app_25 proc_uptime:file getattr;
+allow untrusted_app_25 proc_version:file getattr;
+allow untrusted_app_25 radio:unix_stream_socket connectto;
+allow untrusted_app_25 sysfs_batteryinfo:dir search;
+allow untrusted_app_25 sysfs_fps:dir search;
+allow untrusted_app_25 sysfs_fps:file { ioctl read getattr lock map open watch watch_reads };
+allow untrusted_app_25 sysfs_net:dir search;
+allow untrusted_app_25 sysfs_therm:dir { ioctl read getattr lock open watch watch_reads search };
+allow untrusted_app_25 sysfs_therm:file { ioctl read getattr lock map open watch watch_reads };

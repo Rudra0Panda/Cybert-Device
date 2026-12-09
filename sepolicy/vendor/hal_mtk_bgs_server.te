@@ -1,0 +1,8 @@
+allow hal_mtk_bgs_server hal_mtk_bgs_client:binder transfer;
+allow hal_mtk_bgs_server hal_mtk_bgs_client:binder { call transfer };
+allow hal_mtk_bgs_server hal_mtk_bgs_client:fd use;
+allow hal_mtk_bgs_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mtk_bgs_server mtk_hal_bgs_hwservice:hwservice_manager { add find };
+allow hal_mtk_bgs_server mtk_hal_bgs_service:service_manager { add find };
+allow hal_mtk_bgs_server servicemanager:binder { call transfer };
+allow hal_mtk_bgs_server servicemanager:fd use;

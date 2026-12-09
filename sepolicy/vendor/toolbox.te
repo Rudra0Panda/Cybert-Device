@@ -1,0 +1,10 @@
+allow toolbox bllogs_block_device:blk_file { getattr setattr };
+allow toolbox cache_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow toolbox cid_block_device:blk_file { getattr setattr };
+allow toolbox clogo_block_device:blk_file { getattr setattr };
+allow toolbox modem_hob_block_device:blk_file { getattr setattr };
+allow toolbox self:capability chown;
+allow toolbox self:capability fowner;
+allow toolbox utags_block_device:blk_file { getattr setattr };
+dontaudit toolbox self:capability fsetid;
+dontaudit toolbox self:capability kill;

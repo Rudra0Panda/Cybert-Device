@@ -1,0 +1,15 @@
+allow hal_panel_default dri_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_panel_default gpu_device:dir search;
+allow hal_panel_default hal_panel_default_exec:file { read getattr map execute open entrypoint };
+allow hal_panel_default init:unix_stream_socket connectto;
+allow hal_panel_default property_socket:sock_file write;
+allow hal_panel_default sysfs_drm:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_panel_default sysfs_drm:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_panel_default sysfs_drm:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow hal_panel_default sysfs_dt_chosen:dir search;
+allow hal_panel_default sysfs_dt_chosen:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_panel_default sysfs_graphics:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_panel_default sysfs_graphics:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_panel_default sysfs_graphics:lnk_file read;
+allow hal_panel_default vendor_mot_paramfile_prop:file { read getattr map open };
+allow hal_panel_default vendor_mot_paramfile_prop:property_service set;

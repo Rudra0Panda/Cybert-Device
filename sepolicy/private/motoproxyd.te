@@ -1,0 +1,11 @@
+allow motoproxyd apex_mnt_dir:dir { ioctl read getattr lock open watch watch_reads search };
+allow motoproxyd dnsproxyd_socket:sock_file write;
+allow motoproxyd fwmarkd_socket:sock_file write;
+allow motoproxyd motoproxyd_exec:file { read getattr map execute open entrypoint };
+allow motoproxyd netd:unix_stream_socket connectto;
+allow motoproxyd node_type:tcp_socket node_bind;
+allow motoproxyd port_type:tcp_socket { name_bind name_connect };
+allow motoproxyd proc_net_tcp_udp:file { ioctl read getattr lock map open watch watch_reads };
+allow motoproxyd self:capability net_raw;
+allow motoproxyd self:tcp_socket { ioctl read write create getattr setattr lock append map bind connect listen accept getopt setopt shutdown };
+allow motoproxyd system_server:unix_stream_socket connectto;

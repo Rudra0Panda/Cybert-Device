@@ -1,0 +1,9 @@
+allow appdomain appdomain_tmpfs:file { read write getattr map open };
+allow appdomain hbt_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow appdomain magt:binder transfer;
+allow appdomain magt:binder { call transfer };
+allow appdomain magt:fd use;
+allow appdomain self:memfd_file { read write getattr map open };
+allow appdomain system_mtk_amslog_prop:file { read getattr map open };
+allow appdomain system_mtk_hbt_prop:file { read getattr map open };
+allow appdomain system_mtk_pmb_file:file { read getattr map execute open };

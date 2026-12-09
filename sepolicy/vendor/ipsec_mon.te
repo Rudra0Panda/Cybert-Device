@@ -1,0 +1,15 @@
+allow ipsec_mon devpts:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow ipsec_mon ims_ipsec_data_file:dir { write lock open add_name remove_name search };
+allow ipsec_mon ims_ipsec_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow ipsec_mon init:unix_stream_socket connectto;
+allow ipsec_mon ipsec_mon_exec:file { read getattr map execute open entrypoint };
+allow ipsec_mon proc_net:file { write lock append map open };
+allow ipsec_mon property_socket:sock_file write;
+allow ipsec_mon self:capability { net_admin net_raw };
+allow ipsec_mon self:key_socket { read write create setopt };
+allow ipsec_mon self:netlink_route_socket { read write create bind connect nlmsg_read nlmsg_write };
+allow ipsec_mon self:netlink_xfrm_socket { read write create bind nlmsg_read nlmsg_write };
+allow ipsec_mon self:udp_socket { ioctl create };
+allow ipsec_mon vendor_mtk_network_prop:file { read getattr map open };
+allow ipsec_mon vendor_mtk_network_prop:property_service set;
+dontaudit ipsec_mon kernel:system module_request;

@@ -1,0 +1,9 @@
+allow alpsd_app activity_service:service_manager find;
+allow alpsd_app alpsdevice_service:service_manager { add find };
+allow alpsd_app connectivity_service:service_manager find;
+allow alpsd_app content_capture_service:service_manager find;
+allow alpsd_app display_service:service_manager find;
+allow alpsd_app network_management_service:service_manager find;
+allow alpsd_app notification_service:service_manager find;
+allow alpsd_app privapp_data_file:dir { getattr search };
+allow alpsd_app servicemanager:binder { call transfer };

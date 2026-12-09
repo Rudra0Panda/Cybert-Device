@@ -1,0 +1,8 @@
+allow mtk_lbs_service agnss_proxy:unix_dgram_socket sendto;
+allow mtk_lbs_service agnss_proxy:unix_stream_socket connectto;
+allow mtk_lbs_service agpsd_socket:sock_file write;
+allow mtk_lbs_service gnss_daemon:unix_dgram_socket sendto;
+allow mtk_lbs_service mnld:unix_dgram_socket sendto;
+allow mtk_lbs_service mtk_agpsd:unix_dgram_socket sendto;
+allow mtk_lbs_service mtk_agpsd:unix_stream_socket connectto;
+allow mtk_lbs_service mtk_lbs_service_exec:file { read getattr map execute open entrypoint };

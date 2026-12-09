@@ -1,0 +1,9 @@
+allow zui_power_off_alarm init:unix_stream_socket connectto;
+allow zui_power_off_alarm powerctl_prop:file { read getattr map open };
+allow zui_power_off_alarm powerctl_prop:property_service set;
+allow zui_power_off_alarm property_socket:sock_file write;
+allow zui_power_off_alarm rtc_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow zui_power_off_alarm self:capability2 wake_alarm;
+allow zui_power_off_alarm sysfs_rtc:dir { ioctl read getattr lock open watch watch_reads search };
+allow zui_power_off_alarm sysfs_rtc:file { ioctl read getattr lock map open watch watch_reads };
+allow zui_power_off_alarm zui_power_off_alarm_exec:file { read getattr map execute open entrypoint };

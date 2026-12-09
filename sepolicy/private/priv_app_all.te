@@ -1,0 +1,12 @@
+allow priv_app_all carrier_prop:file { read getattr map open };
+allow priv_app_all channel_id_prop:file { read getattr map open };
+allow priv_app_all fb_partner_id_prop:file { read getattr map open };
+allow priv_app_all ims_dbg_prop:file { read getattr map open };
+allow priv_app_all iqi_service:service_manager find;
+allow priv_app_all mnt_product_file:dir search;
+allow priv_app_all mot_radio_service:service_manager find;
+allow priv_app_all mot_system_service:service_manager find;
+allow priv_app_all persist_log_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow priv_app_all persist_log_file:file { ioctl read getattr lock map open watch watch_reads };
+allow priv_app_all soundtrigger_middleware_service:service_manager find;
+allow priv_app_all uce_service:service_manager find;

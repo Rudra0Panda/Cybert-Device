@@ -1,0 +1,12 @@
+allow mtk_hal_usb init:unix_stream_socket connectto;
+allow mtk_hal_usb mtk_hal_usb_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_usb property_socket:sock_file write;
+allow mtk_hal_usb sysfs_extcon:dir search;
+allow mtk_hal_usb sysfs_extcon:file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_usb sysfs_usb_nonplat:dir { ioctl read getattr lock open watch watch_reads search };
+allow mtk_hal_usb sysfs_usb_nonplat:file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_hal_usb sysfs_usb_nonplat:file { write lock append map open };
+allow mtk_hal_usb sysfs_usb_nonplat:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_hal_usb usb_control_prop:file { read getattr map open };
+allow mtk_hal_usb vendor_mtk_usb_prop:file { read getattr map open };
+allow mtk_hal_usb vendor_mtk_usb_prop:property_service set;

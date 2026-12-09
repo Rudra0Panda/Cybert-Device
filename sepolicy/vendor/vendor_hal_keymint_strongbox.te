@@ -1,0 +1,11 @@
+allow vendor_hal_keymint_strongbox init:unix_stream_socket connectto;
+allow vendor_hal_keymint_strongbox property_socket:sock_file write;
+allow vendor_hal_keymint_strongbox secure_element:binder { call transfer };
+allow vendor_hal_keymint_strongbox secure_element:fd use;
+allow vendor_hal_keymint_strongbox secure_element_service:service_manager find;
+allow vendor_hal_keymint_strongbox vendor_hal_keymint_strongbox_exec:file { read getattr map execute open entrypoint };
+allow vendor_hal_keymint_strongbox vendor_mot_secure_element_prop:file { read getattr map open };
+allow vendor_hal_keymint_strongbox vendor_mot_secure_element_prop:property_service set;
+allow vendor_hal_keymint_strongbox vendor_mot_tcmd_prop:file { read getattr map open };
+allow vendor_hal_keymint_strongbox vendor_mot_tcmd_prop:property_service set;
+allow vendor_hal_keymint_strongbox vendor_security_patch_level_prop:file { read getattr map open };

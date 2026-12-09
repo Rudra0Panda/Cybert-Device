@@ -1,0 +1,13 @@
+allow thermald activity_service:service_manager find;
+allow thermald devpts:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow thermald proc_net:file { ioctl read getattr lock map open watch watch_reads };
+allow thermald self:capability net_admin;
+allow thermald self:netlink_route_socket { read write create getattr bind setopt nlmsg_read nlmsg_write };
+allow thermald servicemanager:binder { call transfer };
+allow thermald shell_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow thermald sysfs_net:dir search;
+allow thermald sysfs_thermald:file { ioctl read getattr lock map open watch watch_reads };
+allow thermald system_server:binder { call transfer };
+allow thermald system_server:fd use;
+allow thermald thermald_exec:file { read getattr map execute open entrypoint };
+allow thermald toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

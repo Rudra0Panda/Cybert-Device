@@ -1,0 +1,8 @@
+app_domain(alpsd_app)
+app_domain(apmsrv_app)
+app_domain(em_app)
+app_domain(moto_app)
+app_domain(moto_dci_app)
+app_domain(paks_app)
+app_domain(rsu_app)
+app_domain(teeregistryd_app)

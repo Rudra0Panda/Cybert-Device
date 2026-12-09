@@ -1,0 +1,11 @@
+allow hal_camera imager_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_camera imager_data_file:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_camera mtk_ccd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_camera mtk_v4l2_media_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_camera mtk_v4l2_media_device:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_camera sysfs_mods_camd:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_camera vendor_mot_camera_aux_prop:file { read getattr map open };
+allow hal_camera vendor_mot_camera_aux_prop:property_service set;
+allow hal_camera vendor_mot_hw_prop:file { read getattr map open };
+allow hal_camera vendor_sysfs_battery_supply:dir search;
+allow hal_camera vendor_sysfs_battery_supply:file { ioctl read getattr lock map open watch watch_reads };

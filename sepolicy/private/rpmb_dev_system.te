@@ -1,0 +1,9 @@
+allow rpmb_dev_system metadata_file:dir { write lock open add_name remove_name search };
+allow rpmb_dev_system metadata_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow rpmb_dev_system rpmb_dev_system_exec:file { read getattr map execute open entrypoint };
+allow rpmb_dev_system rpmb_dev_system_socket:sock_file { ioctl read write getattr lock append map open watch watch_reads };
+allow rpmb_dev_system secure_storage_rpmb_system_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow rpmb_dev_system secure_storage_rpmb_system_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow rpmb_dev_system secure_storage_rpmb_system_file:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow rpmb_dev_system secure_storage_rpmb_system_file:sock_file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow rpmb_dev_system tmpfs:lnk_file read;

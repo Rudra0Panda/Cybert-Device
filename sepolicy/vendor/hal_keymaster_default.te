@@ -1,0 +1,16 @@
+allow hal_keymaster_default debugfs_tracing:file { write lock append map open };
+allow hal_keymaster_default init:unix_stream_socket connectto;
+allow hal_keymaster_default kisd:unix_stream_socket connectto;
+allow hal_keymaster_default mnt_vendor_file:dir search;
+allow hal_keymaster_default mnt_vendor_file:file { read getattr open };
+allow hal_keymaster_default mnt_vendor_trustlet_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_keymaster_default mnt_vendor_trustlet_file:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_keymaster_default mnt_vendor_trustlet_file:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow hal_keymaster_default persist_data_file:dir search;
+allow hal_keymaster_default persist_data_file:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_keymaster_default property_socket:sock_file write;
+allow hal_keymaster_default teei_client_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_keymaster_default tkcore_admin_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_keymaster_default ut_keymaster_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_keymaster_default vendor_mtk_soter_teei_prop:file { read getattr map open };
+allow hal_keymaster_default vendor_mtk_soter_teei_prop:property_service set;

@@ -1,0 +1,14 @@
+allow zygote cct_app_data_file:dir getattr;
+allow zygote hbt_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow zygote proc_pid_max:file { ioctl read getattr lock map open watch watch_reads };
+allow zygote self:memfd_file { read write getattr map open };
+allow zygote system_mtk_app32_boost_prop:file { read getattr map open };
+allow zygote system_mtk_hbt_prop:file { read getattr map open };
+allow zygote system_mtk_rsc_sys_prop:file { read getattr map open };
+allow zygote zygote_tmpfs:file open;
+dontaudit zygote proc_security:file read;
+dontaudit zygote self:capability sys_nice;
+dontaudit zygote system_file:dir write;
+dontaudit zygote vendor_apex_file:dir read;
+dontaudit zygote vendor_apex_file:file read;
+dontaudit zygote vendor_file:dir read;

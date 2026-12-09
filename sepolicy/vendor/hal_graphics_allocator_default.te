@@ -1,0 +1,11 @@
+allow hal_graphics_allocator_default debugfs_ion:dir search;
+allow hal_graphics_allocator_default debugfs_tracing:file { write lock append map open };
+allow hal_graphics_allocator_default dmabuf_mtk_slc_heap_device:chr_file { ioctl read getattr lock open watch watch_reads };
+allow hal_graphics_allocator_default dmabuf_system_heap_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow hal_graphics_allocator_default dmabuf_system_secure_heap_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow hal_graphics_allocator_default dumpstate:fd use;
+allow hal_graphics_allocator_default dumpstate:fifo_file write;
+allow hal_graphics_allocator_default gpu_device:dir search;
+allow hal_graphics_allocator_default mobicore_user_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_graphics_allocator_default proc_ged:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_graphics_allocator_default sw_sync_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

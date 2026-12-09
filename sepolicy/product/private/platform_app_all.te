@@ -1,0 +1,8 @@
+allow platform_app_all amazon_partner_id_prop:file { read getattr map open };
+allow platform_app_all amazon_partner_id_prop:property_service set;
+allow platform_app_all framework_prop:file { read getattr map open };
+allow platform_app_all framework_prop:property_service set;
+allow platform_app_all product_tetras_prop:file { read getattr map open };
+allow platform_app_all product_tetras_prop:property_service set;
+allow platform_app_all radio_cc_version_prop:file { read getattr map open };
+allow platform_app_all radio_cc_version_prop:property_service set;

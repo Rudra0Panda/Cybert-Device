@@ -1,0 +1,12 @@
+allow volte_rcs_ua debugfs_tracing:file { write open };
+allow volte_rcs_ua init:unix_stream_socket connectto;
+allow volte_rcs_ua property_socket:sock_file write;
+allow volte_rcs_ua radio_control_prop:file { read getattr map open };
+allow volte_rcs_ua rcs_rild_socket:sock_file { read write getattr append open };
+allow volte_rcs_ua rcs_volte_stack:unix_stream_socket { read getattr connectto };
+allow volte_rcs_ua rcs_volte_stack_socket:sock_file { read write getattr append open };
+allow volte_rcs_ua rild:unix_stream_socket { read getattr connectto };
+allow volte_rcs_ua servicemanager:binder { call transfer };
+allow volte_rcs_ua vendor_mtk_service_rcs_prop:file { read getattr map open };
+allow volte_rcs_ua vendor_mtk_service_rcs_prop:property_service set;
+allow volte_rcs_ua volte_rcs_ua_exec:file { read getattr map execute open entrypoint };

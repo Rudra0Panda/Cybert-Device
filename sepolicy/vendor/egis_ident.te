@@ -1,0 +1,10 @@
+allow egis_ident egis_ident_exec:file { read getattr map execute open entrypoint };
+allow egis_ident etsd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow egis_ident init:unix_stream_socket connectto;
+allow egis_ident init_fingerprint:fd use;
+allow egis_ident init_fingerprint:process sigchld;
+allow egis_ident ion_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow egis_ident property_socket:sock_file write;
+allow egis_ident tee_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow egis_ident vendor_mot_fingerprint_prop:file { read getattr map open };
+allow egis_ident vendor_mot_fingerprint_prop:property_service set;

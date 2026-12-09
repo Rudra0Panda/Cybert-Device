@@ -1,0 +1,9 @@
+allow mtk_hal_gnss aol_geofence_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow mtk_hal_gnss gnss_daemon:unix_dgram_socket sendto;
+allow mtk_hal_gnss mnld:unix_dgram_socket sendto;
+allow mtk_hal_gnss mnld_data_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow mtk_hal_gnss mnld_data_file:sock_file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mtk_hal_gnss mtk_hal_gnss:capability2 wake_alarm;
+allow mtk_hal_gnss mtk_hal_gnss_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_gnss vndbinder_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_gnss vndservicemanager:binder { call transfer };

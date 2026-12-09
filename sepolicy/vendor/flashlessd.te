@@ -1,0 +1,9 @@
+allow flashlessd flashlessd_exec:file { read getattr map execute open entrypoint };
+allow flashlessd nvdata_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow flashlessd nvdata_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow flashlessd nvdata_file:lnk_file read;
+allow flashlessd nvram_data_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow flashlessd nvram_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow flashlessd nvram_data_file:lnk_file read;
+allow flashlessd nvram_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow flashlessd ttyMT_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

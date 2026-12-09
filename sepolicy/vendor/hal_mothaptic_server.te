@@ -1,0 +1,14 @@
+allow hal_mothaptic_server hal_mothaptic_aidl_service:service_manager { add find };
+allow hal_mothaptic_server hal_mothaptic_client:binder transfer;
+allow hal_mothaptic_server hal_mothaptic_client:binder { call transfer };
+allow hal_mothaptic_server hal_mothaptic_client:fd use;
+allow hal_mothaptic_server servicemanager:binder { call transfer };
+allow hal_mothaptic_server servicemanager:fd use;
+allow hal_mothaptic_server sysfs_leds:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_mothaptic_server sysfs_leds:file { ioctl read getattr lock map open watch watch_reads };
+allow hal_mothaptic_server sysfs_leds:file { write lock append map open };
+allow hal_mothaptic_server sysfs_leds:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow hal_mothaptic_server sysfs_vibrator:dir search;
+allow hal_mothaptic_server sysfs_vibrator:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_mothaptic_server sysfs_vibrator:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_mothaptic_server sysfs_vibrator_attr:file { ioctl read write getattr lock append map open watch watch_reads };

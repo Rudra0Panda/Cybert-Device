@@ -1,0 +1,10 @@
+allow mtk_hal_keyinstall debugfs_tracing:file write;
+allow mtk_hal_keyinstall key_install_data_file:dir { write add_name remove_name search };
+allow mtk_hal_keyinstall key_install_data_file:file { read write create getattr setattr append unlink open };
+allow mtk_hal_keyinstall mobicore:unix_stream_socket connectto;
+allow mtk_hal_keyinstall mobicore_data_file:dir search;
+allow mtk_hal_keyinstall mobicore_data_file:file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_hal_keyinstall mobicore_user_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow mtk_hal_keyinstall mtk_hal_keyinstall_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_keyinstall persist_data_file:dir { write add_name search };
+allow mtk_hal_keyinstall persist_data_file:file { read write create getattr setattr open };

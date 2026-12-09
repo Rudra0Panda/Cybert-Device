@@ -1,0 +1,12 @@
+allow DcxoSetCap DcxoSetCap_exec:file { read getattr map execute open entrypoint };
+allow DcxoSetCap gsi_metadata_file:dir search;
+allow DcxoSetCap metadata_file:dir search;
+allow DcxoSetCap mnt_vendor_file:dir search;
+allow DcxoSetCap nvdata_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow DcxoSetCap nvdata_file:file { ioctl read write getattr lock append map open watch watch_reads };
+allow DcxoSetCap proc_bootconfig:file { read getattr open };
+allow DcxoSetCap proc_cmdline:file { ioctl read getattr lock map open watch watch_reads };
+allow DcxoSetCap sysfs_boot_mode:file { ioctl read getattr lock map open watch watch_reads };
+allow DcxoSetCap sysfs_dcxo:file { ioctl read write getattr lock append map open watch watch_reads };
+allow DcxoSetCap sysfs_dt_firmware_android:dir { ioctl read getattr lock open watch watch_reads search };
+allow DcxoSetCap sysfs_dt_firmware_android:file { ioctl read getattr lock map open watch watch_reads };

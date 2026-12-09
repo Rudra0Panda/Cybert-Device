@@ -1,0 +1,9 @@
+allow mtk_hal_dfps hwservicemanager:binder { call transfer };
+allow mtk_hal_dfps hwservicemanager_prop:file { read getattr map open };
+allow mtk_hal_dfps mtk_dfrc_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_dfps mtk_hal_dfps_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_dfps proc_net:dir { ioctl read getattr lock open watch watch_reads search };
+allow mtk_hal_dfps proc_net:file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_hal_dfps proc_net:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_hal_dfps vndbinder_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_dfps vndservicemanager:binder { call transfer };

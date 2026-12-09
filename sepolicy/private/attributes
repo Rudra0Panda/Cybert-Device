@@ -1,0 +1,8 @@
+hal_attribute(mtk_meta);
+hal_attribute(mtk_postproc);
+hal_attribute(mtk_uievent);
+hal_attribute(mtk_vgo);
+hal_attribute(teei_prov);
+hal_attribute(teei_widevine);
+attribute hal_graphics_allocator_dbi_domain;
+attribute moto_protected_hal_domain;

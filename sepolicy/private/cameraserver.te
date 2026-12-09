@@ -1,0 +1,11 @@
+allow cameraserver camera_cfa_prop:file { read getattr map open };
+allow cameraserver debug_prop:file { read getattr map open };
+allow cameraserver debug_prop:property_service set;
+allow cameraserver exported_system_prop:file { read getattr map open };
+allow cameraserver exported_system_prop:property_service set;
+allow cameraserver init:unix_stream_socket connectto;
+allow cameraserver mot_system_service:service_manager find;
+allow cameraserver mtk_perf_service:service_manager find;
+allow cameraserver property_socket:sock_file write;
+allow cameraserver system_prop:file { read getattr map open };
+allow cameraserver system_prop:property_service set;

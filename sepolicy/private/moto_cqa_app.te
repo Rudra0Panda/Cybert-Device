@@ -1,0 +1,13 @@
+allow moto_cqa_app appdomain:memfd_file { read write getattr map execute };
+allow moto_cqa_app appdomain_tmpfs:file { read write getattr map execute };
+allow moto_cqa_app init:unix_stream_socket connectto;
+allow moto_cqa_app moto_battinfo_prop:file { read getattr map open };
+allow moto_cqa_app moto_battinfo_prop:property_service set;
+allow moto_cqa_app moto_oobe_rubbish_prop:file { read getattr map open };
+allow moto_cqa_app moto_oobe_rubbish_prop:property_service set;
+allow moto_cqa_app moto_upgrade_enable_keymint_prop:file { read getattr map open };
+allow moto_cqa_app moto_upgrade_enable_keymint_prop:property_service set;
+allow moto_cqa_app property_socket:sock_file write;
+allow moto_cqa_app rkp_config_prop:file { read getattr map open };
+allow moto_cqa_app sysfs_net:dir { ioctl read getattr lock open watch watch_reads search };
+allow moto_cqa_app sysfs_net:file { ioctl read getattr lock map open watch watch_reads };

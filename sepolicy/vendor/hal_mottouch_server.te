@@ -1,0 +1,10 @@
+allow hal_mottouch_server hal_mottouch_aidl_service:service_manager { add find };
+allow hal_mottouch_server hal_mottouch_client:binder transfer;
+allow hal_mottouch_server hal_mottouch_client:binder { call transfer };
+allow hal_mottouch_server hal_mottouch_client:fd use;
+allow hal_mottouch_server hal_mottouch_hwservice:hwservice_manager { add find };
+allow hal_mottouch_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mottouch_server servicemanager:binder { call transfer };
+allow hal_mottouch_server servicemanager:fd use;
+allow hal_mottouch_server sysfs_touchclass:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_mottouch_server sysfs_touchclass:file { ioctl read write getattr lock append map open watch watch_reads };

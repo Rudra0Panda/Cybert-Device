@@ -1,0 +1,13 @@
+allow mtk_hal_nwk_opt init:unix_stream_socket connectto;
+allow mtk_hal_nwk_opt input_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_nwk_opt input_device:dir { ioctl read getattr lock open watch watch_reads search };
+allow mtk_hal_nwk_opt input_device:file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_nwk_opt mtk_hal_nwk_opt_exec:file { read getattr map execute open entrypoint };
+allow mtk_hal_nwk_opt nwkopt_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow mtk_hal_nwk_opt property_socket:sock_file write;
+allow mtk_hal_nwk_opt servicemanager:binder { call transfer };
+allow mtk_hal_nwk_opt sysfs_fpsgo:dir search;
+allow mtk_hal_nwk_opt sysfs_fpsgo:file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_nwk_opt tx_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mtk_hal_nwk_opt vendor_mtk_nwk_opt_prop:file { read getattr map open };
+allow mtk_hal_nwk_opt vendor_mtk_nwk_opt_prop:property_service set;

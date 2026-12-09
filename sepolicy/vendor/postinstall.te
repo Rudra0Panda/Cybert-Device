@@ -1,0 +1,9 @@
+allow postinstall block_device:dir search;
+allow postinstall block_device:dir { getattr search };
+allow postinstall dm_device:blk_file getattr;
+allow postinstall dm_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow postinstall postinstall_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow postinstall preloader_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow postinstall self:capability sys_admin;
+allow postinstall sysfs_devices_block:dir search;
+allow postinstall userdata_block_device:blk_file getattr;

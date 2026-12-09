@@ -1,0 +1,15 @@
+allow mmi_laser kmsg_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mmi_laser mmi_laser_exec:file { read getattr map execute open entrypoint };
+allow mmi_laser mnt_vendor_file:dir search;
+allow mmi_laser persist_camera_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_laser persist_camera_file:file { ioctl read getattr lock map open watch watch_reads };
+allow mmi_laser persist_data_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_laser self:capability { chown fowner };
+allow mmi_laser sysfs_laser:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_laser sysfs_laser:file { ioctl read write getattr setattr lock append map open watch watch_reads };
+allow mmi_laser sysfs_laser:lnk_file { read getattr };
+allow mmi_laser sysfs_range:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_laser sysfs_range:file { ioctl read write getattr lock append map open watch watch_reads };
+allow mmi_laser vendor_file:file execute_no_trans;
+allow mmi_laser vendor_shell_exec:file { ioctl read getattr lock map open watch watch_reads };
+allow mmi_laser vendor_toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

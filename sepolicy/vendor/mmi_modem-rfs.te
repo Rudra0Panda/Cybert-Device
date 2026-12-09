@@ -1,0 +1,10 @@
+allow mmi_modem-rfs mmi_modem-rfs_exec:file { read getattr map execute open entrypoint };
+allow mmi_modem-rfs mtk_radio_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow mmi_modem-rfs mtk_radio_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mmi_modem-rfs nvdata_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow mmi_modem-rfs nvdata_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mmi_modem-rfs panic_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow mmi_modem-rfs panic_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mmi_modem-rfs self:capability { chown fowner fsetid };
+allow mmi_modem-rfs vendor_file:file execute_no_trans;
+allow mmi_modem-rfs vendor_toolbox_exec:file execute_no_trans;

@@ -1,0 +1,13 @@
+allow storageproxyd_system gsi_metadata_file_type:dir search;
+allow storageproxyd_system gsi_public_metadata_file:file { ioctl read getattr lock map open watch watch_reads };
+allow storageproxyd_system metadata_file:dir search;
+allow storageproxyd_system proc_bootconfig:file { ioctl read getattr lock map open watch watch_reads };
+allow storageproxyd_system proc_cmdline:file { ioctl read getattr lock map open watch watch_reads };
+allow storageproxyd_system rpmb_dev_system:unix_stream_socket connectto;
+allow storageproxyd_system rpmb_dev_system_socket:sock_file write;
+allow storageproxyd_system secure_storage_persist_system_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow storageproxyd_system secure_storage_persist_system_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow storageproxyd_system secure_storage_system_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow storageproxyd_system secure_storage_system_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow storageproxyd_system self:vsock_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow storageproxyd_system storageproxyd_system_exec:file { read getattr map execute open entrypoint };

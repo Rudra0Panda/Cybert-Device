@@ -1,0 +1,9 @@
+allow usp_service block_device:dir search;
+allow usp_service init:unix_stream_socket connectto;
+allow usp_service proc_net:file { ioctl read write getattr lock append map open watch watch_reads };
+allow usp_service property_socket:sock_file write;
+allow usp_service radio_prop:file { read getattr map open };
+allow usp_service radio_prop:property_service set;
+allow usp_service system_mtk_usp_srv_prop:file { read getattr map open };
+allow usp_service system_mtk_usp_srv_prop:property_service set;
+allow usp_service usp_service_exec:file { read getattr map execute open entrypoint };

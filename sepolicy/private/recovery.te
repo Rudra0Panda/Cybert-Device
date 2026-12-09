@@ -1,0 +1,14 @@
+allow recovery block_device:dir search;
+allow recovery boottime_prop:file { read getattr map open };
+allow recovery boottime_prop:property_service set;
+allow recovery dm_device:chr_file { ioctl read write getattr lock append open watch watch_reads };
+allow recovery init:unix_stream_socket connectto;
+allow recovery kmsg_device:chr_file { write lock append open };
+allow recovery mtd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow recovery mtd_device:dir search;
+allow recovery proc_bootconfig:file { ioctl read getattr lock map open watch watch_reads };
+allow recovery proc_cmdline:file { ioctl read getattr lock map open watch watch_reads };
+allow recovery property_socket:sock_file write;
+allow recovery self:capability sys_admin;
+allow recovery self:capability { fsetid sys_rawio sys_resource };
+allow recovery userdata_block_device:blk_file { ioctl read write getattr lock append open watch watch_reads };

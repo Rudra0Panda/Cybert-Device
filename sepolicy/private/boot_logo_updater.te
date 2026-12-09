@@ -1,0 +1,14 @@
+allow boot_logo_updater block_device:dir search;
+allow boot_logo_updater boot_logo_updater_exec:file { read getattr map execute open entrypoint };
+allow boot_logo_updater graphics_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow boot_logo_updater graphics_device:dir search;
+allow boot_logo_updater init:unix_stream_socket connectto;
+allow boot_logo_updater kmsg_device:chr_file { write lock append map open };
+allow boot_logo_updater mtd_device:blk_file { ioctl read getattr lock map open watch watch_reads };
+allow boot_logo_updater mtd_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow boot_logo_updater mtd_device:dir search;
+allow boot_logo_updater property_socket:sock_file write;
+allow boot_logo_updater rootfs:file { ioctl read getattr lock map open watch watch_reads };
+allow boot_logo_updater sysfs:dir { ioctl read getattr lock open watch watch_reads search };
+allow boot_logo_updater system_prop:file { read getattr map open };
+allow boot_logo_updater system_prop:property_service set;

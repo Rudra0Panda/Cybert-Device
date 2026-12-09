@@ -1,0 +1,6 @@
+app_domain(arcore_app)
+app_domain(moto_camera_app)
+app_domain(moto_gamemode_app)
+app_domain(moto_sar_app)
+app_domain(moto_stylus_app)
+app_domain(msft_ltw_app)

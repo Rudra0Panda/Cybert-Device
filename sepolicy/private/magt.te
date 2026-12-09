@@ -1,0 +1,17 @@
+allow magt apex_info_file:file { ioctl read getattr lock map open watch watch_reads };
+allow magt appdomain:binder transfer;
+allow magt appdomain:binder { call transfer };
+allow magt appdomain:fd use;
+allow magt audioserver:binder { call transfer };
+allow magt audioserver:fd use;
+allow magt audioserver_service:service_manager find;
+allow magt bootanim:binder transfer;
+allow magt hal_health:memfd_file { read write getattr map };
+allow magt hal_mtk_sf:memfd_file { read write getattr map };
+allow magt hal_thermal:memfd_file { read write getattr map };
+allow magt magt_exec:file { read getattr map execute open entrypoint };
+allow magt magt_service:service_manager { add find };
+allow magt servicemanager:binder { call transfer };
+allow magt surfaceflinger:binder { call transfer };
+allow magt surfaceflinger:fd use;
+allow magt system_server:binder transfer;

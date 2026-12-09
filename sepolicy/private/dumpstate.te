@@ -1,0 +1,14 @@
+allow dumpstate apk_data_file:dir { getattr search };
+allow dumpstate fuse:dir { write lock open add_name remove_name search };
+allow dumpstate fuse:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow dumpstate kmsg_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow dumpstate log_app_data_file:file append;
+allow dumpstate mmi_bootlog_data_file:dir { getattr search };
+allow dumpstate mnt_user_file:dir search;
+allow dumpstate mnt_user_file:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow dumpstate self:capability { sys_admin sys_nice };
+allow dumpstate storage_file:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow dumpstate sysfs_vibrator:file { write lock append map open };
+dontaudit dumpstate app_zygote:process signal;
+dontaudit dumpstate hal_mtk_batching:binder call;
+dontaudit dumpstate magt:binder call;

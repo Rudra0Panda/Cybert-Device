@@ -1,0 +1,6 @@
+type arcore_app, appdomain, domain;
+type moto_camera_app, appdomain, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+type moto_gamemode_app, appdomain, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+type moto_sar_app, appdomain, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+type moto_stylus_app, appdomain, bluetoothdomain, coredomain, domain, motoappdomain, netdomain;
+type msft_ltw_app, appdomain, bluetoothdomain, domain, netdomain, noncoredomain;

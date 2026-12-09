@@ -1,0 +1,8 @@
+allow move_thermal_config kmsg_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow move_thermal_config move_thermal_config_exec:file { read getattr map execute open entrypoint };
+allow move_thermal_config thermal_core_data_file:dir { write add_name search };
+allow move_thermal_config thermal_core_data_file:file { ioctl read getattr lock map open watch watch_reads };
+allow move_thermal_config thermal_core_data_file:lnk_file { read create };
+allow move_thermal_config vendor_mot_thermal_prop:file { read getattr map open };
+allow move_thermal_config vendor_shell_exec:file { ioctl read getattr lock map open watch watch_reads };
+allow move_thermal_config vendor_toolbox_exec:file execute_no_trans;

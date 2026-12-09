@@ -1,0 +1,17 @@
+allow netd dhcp_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow netd dhcp_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow netd em_app:fd use;
+allow netd em_app:tcp_socket { read write getattr setattr lock append map bind connect getopt setopt shutdown };
+allow netd mdi_redirector:fd use;
+allow netd mdi_redirector:tcp_socket { read write getattr setattr lock append map bind connect getopt setopt shutdown };
+allow netd mdmi_redirector:fd use;
+allow netd mdmi_redirector:tcp_socket { read write getattr setattr lock append map bind connect getopt setopt shutdown };
+allow netd motoproxyd:fd use;
+allow netd motoproxyd:tcp_socket { ioctl read write create getattr setattr lock append map bind connect listen accept getopt setopt shutdown };
+allow netd mtk_perf_service:service_manager find;
+allow netd servicemanager:fd use;
+allow netd system_prop:file { read getattr map open };
+allow netd system_prop:property_service set;
+allow netd teeregistryd_app:fd use;
+allow netd teeregistryd_app:tcp_socket { read write getattr setattr lock append map bind connect getopt setopt shutdown };
+dontaudit netd surfaceflinger:fd use;

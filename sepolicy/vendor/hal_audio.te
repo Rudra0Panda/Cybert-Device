@@ -1,0 +1,10 @@
+allow hal_audio cutback_socket:sock_file write;
+allow hal_audio fwk_sensor_hwservice:hwservice_manager find;
+allow hal_audio init:unix_stream_socket connectto;
+allow hal_audio logd:unix_stream_socket connectto;
+allow hal_audio logd_socket:sock_file write;
+allow hal_audio property_socket:sock_file write;
+allow hal_audio rild:unix_stream_socket connectto;
+allow hal_audio system_server:binder transfer;
+allow hal_audio system_server:binder { call transfer };
+allow hal_audio system_server:fd use;

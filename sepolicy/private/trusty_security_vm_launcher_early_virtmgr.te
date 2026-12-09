@@ -1,0 +1,14 @@
+allow trusty_security_vm_launcher_early_virtmgr crosvm_exec:file { read getattr map execute open };
+allow trusty_security_vm_launcher_early_virtmgr early_virtmgr_exec:file { read getattr map execute open entrypoint };
+allow trusty_security_vm_launcher_early_virtmgr hal_secretkeeper:memfd_file { read write getattr map };
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:dir search;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:fd use;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:fifo_file { ioctl read write getattr };
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:file read;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:lnk_file read;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:process sigchld;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher:unix_stream_socket { ioctl read write getattr getopt };
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher_early_virtmgr_crosvm:process transition;
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher_early_virtmgr_crosvm:process { siginh rlimitinh };
+allow trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher_tmpfs:file { ioctl read write getattr lock append map open watch watch_reads };
+dontaudit trusty_security_vm_launcher_early_virtmgr trusty_security_vm_launcher_early_virtmgr_crosvm:process noatsecure;

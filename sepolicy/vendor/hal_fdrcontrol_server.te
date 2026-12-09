@@ -1,0 +1,8 @@
+allow hal_fdrcontrol_server dumpstate:fd use;
+allow hal_fdrcontrol_server dumpstate:fifo_file write;
+allow hal_fdrcontrol_server hal_fdrcontrol_aidl_service:service_manager { add find };
+allow hal_fdrcontrol_server hal_fdrcontrol_client:binder transfer;
+allow hal_fdrcontrol_server hal_fdrcontrol_client:binder { call transfer };
+allow hal_fdrcontrol_server hal_fdrcontrol_client:fd use;
+allow hal_fdrcontrol_server servicemanager:binder { call transfer };
+allow hal_fdrcontrol_server servicemanager:fd use;

@@ -1,0 +1,8 @@
+allow hal_keymaster_attestation hal_keymaster_attestation_exec:file { read getattr map execute open entrypoint };
+allow hal_keymaster_attestation mnt_vendor_file:dir search;
+allow hal_keymaster_attestation mobicore:unix_stream_socket connectto;
+allow hal_keymaster_attestation mobicore_user_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_keymaster_attestation persist_data_file:dir { write lock open add_name remove_name search };
+allow hal_keymaster_attestation persist_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow hal_keymaster_attestation tee_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_keymaster_attestation tkcore_admin_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

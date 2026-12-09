@@ -1,0 +1,11 @@
+allow wmt_loader devpts:chr_file { ioctl read write getattr lock append map execute open watch watch_reads execute_no_trans };
+allow wmt_loader init:unix_stream_socket connectto;
+allow wmt_loader proc_wmtdbg:file setattr;
+allow wmt_loader proc_wmtuserproc:file setattr;
+allow wmt_loader property_socket:sock_file write;
+allow wmt_loader self:capability chown;
+allow wmt_loader stpwmt_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow wmt_loader vendor_mtk_wmt_prop:file { read getattr map open };
+allow wmt_loader vendor_mtk_wmt_prop:property_service set;
+allow wmt_loader wmt_loader_exec:file { read getattr map execute open entrypoint };
+allow wmt_loader wmtdetect_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };

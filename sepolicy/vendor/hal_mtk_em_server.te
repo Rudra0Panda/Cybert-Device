@@ -1,0 +1,8 @@
+allow hal_mtk_em_server hal_mtk_em_client:binder transfer;
+allow hal_mtk_em_server hal_mtk_em_client:binder { call transfer };
+allow hal_mtk_em_server hal_mtk_em_client:fd use;
+allow hal_mtk_em_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mtk_em_server mtk_hal_em_hwservice:hwservice_manager { add find };
+allow hal_mtk_em_server mtk_hal_em_service:service_manager { add find };
+allow hal_mtk_em_server servicemanager:binder { call transfer };
+allow hal_mtk_em_server servicemanager:fd use;

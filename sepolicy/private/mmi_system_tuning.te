@@ -1,0 +1,13 @@
+allow mmi_system_tuning device_config_service:service_manager find;
+allow mmi_system_tuning kmsg_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mmi_system_tuning mmi_system_tuning_exec:file { read getattr map execute open entrypoint };
+allow mmi_system_tuning proc_meminfo:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_system_tuning proc_meminfo:file { ioctl read getattr lock map open watch watch_reads };
+allow mmi_system_tuning proc_meminfo:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow mmi_system_tuning servicemanager:binder { call transfer };
+allow mmi_system_tuning shell_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow mmi_system_tuning system_file:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow mmi_system_tuning system_server:binder transfer;
+allow mmi_system_tuning system_server:binder { call transfer };
+allow mmi_system_tuning system_server:fd use;
+allow mmi_system_tuning toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

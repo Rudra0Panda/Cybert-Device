@@ -1,0 +1,10 @@
+allow hal_alpsdevice_default hal_alpsdevice_default_exec:file { read getattr map execute open entrypoint };
+allow hal_alpsdevice_default mnt_sdcard_file:lnk_file read;
+allow hal_alpsdevice_default mnt_user_file:dir search;
+allow hal_alpsdevice_default mnt_user_file:lnk_file read;
+allow hal_alpsdevice_default mobicore_user_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_alpsdevice_default rild:unix_stream_socket connectto;
+allow hal_alpsdevice_default rild_oem_socket:sock_file write;
+allow hal_alpsdevice_default sdcardfs:dir search;
+allow hal_alpsdevice_default storage_file:lnk_file read;
+allow hal_alpsdevice_default tmpfs:lnk_file read;

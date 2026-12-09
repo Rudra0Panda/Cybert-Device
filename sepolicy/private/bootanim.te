@@ -1,0 +1,18 @@
+allow bootanim carrier_prop:file { read getattr map open };
+allow bootanim debug_prop:file { read getattr map open };
+allow bootanim debug_prop:property_service set;
+allow bootanim magt:binder { call transfer };
+allow bootanim magt:fd use;
+allow bootanim magt_service:service_manager find;
+allow bootanim mediaserver:binder { call transfer };
+allow bootanim mediaserver:fd use;
+allow bootanim mediaserver_service:service_manager find;
+allow bootanim mot_bootanimation_prop:file { read getattr map open };
+allow bootanim permission_service:service_manager find;
+allow bootanim resourcecache_data_file:dir search;
+allow bootanim resourcecache_data_file:file { ioctl read getattr lock map open watch watch_reads };
+allow bootanim surfaceflinger:fifo_file { ioctl read write getattr lock append map open watch watch_reads };
+allow bootanim system_data_bootanim_file:file { ioctl read getattr lock map open watch watch_reads };
+allow bootanim system_mtk_bootani_prop:file { read getattr map open };
+allow bootanim system_mtk_bootani_prop:property_service set;
+allow bootanim theme_prop:file { read getattr map open };

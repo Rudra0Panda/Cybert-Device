@@ -1,0 +1,9 @@
+allow gbe_native gbe_native_exec:file { read getattr map execute open entrypoint };
+allow gbe_native init:unix_stream_socket connectto;
+allow gbe_native proc_perfmgr:dir { ioctl read getattr lock open watch watch_reads search };
+allow gbe_native proc_perfmgr:file { ioctl read write getattr lock append map open watch watch_reads };
+allow gbe_native property_socket:sock_file write;
+allow gbe_native self:netlink_kobject_uevent_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow gbe_native sysfs_boot_mode:file { ioctl read getattr lock map open watch watch_reads };
+allow gbe_native vendor_mtk_gbe_prop:file { read getattr map open };
+allow gbe_native vendor_mtk_gbe_prop:property_service set;

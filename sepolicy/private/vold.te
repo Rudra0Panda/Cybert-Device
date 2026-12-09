@@ -1,0 +1,8 @@
+allow vold kernel:system module_request;
+allow vold mmi_bootlog_data_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow vold moto_fbe_checkin_prop:file { read getattr map open };
+allow vold moto_fbe_checkin_prop:property_service set;
+allow vold mtd_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow vold mtd_device:dir search;
+allow vold platform_app:fd use;
+dontaudit vold proc_battery_cmd:dir { ioctl read getattr lock open watch watch_reads search };

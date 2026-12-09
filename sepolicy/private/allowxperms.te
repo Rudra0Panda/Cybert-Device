@@ -1,0 +1,14 @@
+allowxperm app_zygote hbt_device:chr_file ioctl { 0x74a3-0x74a7 };
+allowxperm attiqi_app attiqi_app_devpts:chr_file ioctl { 0x5401-0x5404 0x540b 0x540e-0x5411 0x5413-0x5414 0x5450-0x5451 };
+allowxperm attiqi_app self:socket ioctl { 0xc302 0xc304 };
+allowxperm attiqi_app self:udp_socket ioctl { 0x8927 };
+allowxperm fsck_untrusted vold_device:blk_file ioctl { 0x125e };
+allowxperm gsid dm_device:blk_file ioctl { 0x1278 0x127a };
+allowxperm netd self:unix_stream_socket ioctl { 0x8941 0x89a0 0x89a2 0x89f0 };
+allowxperm recovery userdata_block_device:blk_file ioctl { 0x1260 0x1272 };
+allowxperm recovery userdata_block_device:blk_file ioctl { 0x301 };
+allowxperm resize userdata_block_device:blk_file ioctl { 0x125e 0x127c };
+allowxperm smartplatformserver gpu_device:chr_file ioctl { 0x6400 0x6409 0x642e 0x6443 0x6449 0x64b4 };
+allowxperm system_server system_mtk_pmb_file:file ioctl { 0x6686 };
+allowxperm vold vold_device:blk_file ioctl { 0x125e 0x1260 0x1272 0x1277-0x1278 0x127a-0x127d };
+allowxperm vold vold_device:blk_file ioctl { 0x125e };

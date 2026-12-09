@@ -1,0 +1,10 @@
+allow hal_mothealth_server hal_mothealth_aidl_service:service_manager { add find };
+allow hal_mothealth_server hal_mothealth_client:binder transfer;
+allow hal_mothealth_server hal_mothealth_client:binder { call transfer };
+allow hal_mothealth_server hal_mothealth_client:fd use;
+allow hal_mothealth_server hal_mothealth_hwservice:hwservice_manager { add find };
+allow hal_mothealth_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mothealth_server servicemanager:binder { call transfer };
+allow hal_mothealth_server servicemanager:fd use;
+allow hal_mothealth_server vendor_sysfs_battery_supply:dir { ioctl read getattr lock open watch watch_reads search };
+allow hal_mothealth_server vendor_sysfs_battery_supply:file { ioctl read write getattr lock append map open watch watch_reads };

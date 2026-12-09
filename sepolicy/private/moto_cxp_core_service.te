@@ -1,0 +1,13 @@
+allow moto_cxp_core_service init:unix_stream_socket connectto;
+allow moto_cxp_core_service moto_cxp_core_service_exec:file { read getattr map execute open entrypoint };
+allow moto_cxp_core_service property_socket:sock_file write;
+allow moto_cxp_core_service shell_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow moto_cxp_core_service system_mtk_persist_vendor_vzw_device_type_prop:file { read getattr map open };
+allow moto_cxp_core_service system_mtk_persist_vendor_vzw_device_type_prop:property_service set;
+allow moto_cxp_core_service system_mtk_rcs_support_prop:file { read getattr map open };
+allow moto_cxp_core_service system_mtk_rcs_support_prop:property_service set;
+allow moto_cxp_core_service system_mtk_rtt_prop:file { read getattr map open };
+allow moto_cxp_core_service system_mtk_rtt_prop:property_service set;
+allow moto_cxp_core_service system_mtk_uce_support_prop:file { read getattr map open };
+allow moto_cxp_core_service system_mtk_uce_support_prop:property_service set;
+allow moto_cxp_core_service toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

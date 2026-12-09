@@ -1,0 +1,15 @@
+allow hal_motwlc_server hal_motwlc_aidl_service:service_manager { add find };
+allow hal_motwlc_server hal_motwlc_client:binder transfer;
+allow hal_motwlc_server hal_motwlc_client:binder { call transfer };
+allow hal_motwlc_server hal_motwlc_client:fd use;
+allow hal_motwlc_server hal_motwlc_hwservice:hwservice_manager { add find };
+allow hal_motwlc_server hidl_base_hwservice:hwservice_manager add;
+allow hal_motwlc_server servicemanager:binder { call transfer };
+allow hal_motwlc_server servicemanager:fd use;
+allow hal_motwlc_server sysfs_wls_dev:dir search;
+allow hal_motwlc_server sysfs_wls_dev:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_motwlc_server vendor_sysfs_battery_supply:dir search;
+allow hal_motwlc_server vendor_sysfs_battery_supply:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_motwlc_server vendor_sysfs_battery_supply:lnk_file read;
+allow hal_motwlc_server vendor_sysfs_usb_supply:dir search;
+allow hal_motwlc_server vendor_sysfs_usb_supply:file { ioctl read write getattr lock append map open watch watch_reads };

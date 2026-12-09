@@ -1,0 +1,9 @@
+allow resize block_device:dir search;
+allow resize devpts:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow resize dm_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };
+allow resize metadata_block_device:blk_file getattr;
+allow resize proc_swaps:file { ioctl read write getattr lock append map open watch watch_reads };
+allow resize resize_exec:file execute_no_trans;
+allow resize resize_exec:file { read getattr map execute open entrypoint };
+allow resize sysfs_fs_ext4_features:dir search;
+allow resize userdata_block_device:blk_file { ioctl read write getattr lock append map open watch watch_reads };

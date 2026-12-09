@@ -1,0 +1,10 @@
+allow hal_dumpstate_moto bugreport_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search rmdir };
+allow hal_dumpstate_moto bugreport_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow hal_dumpstate_moto hal_dumpstate_moto_exec:file { read getattr map execute open entrypoint };
+allow hal_dumpstate_moto init:unix_stream_socket connectto;
+allow hal_dumpstate_moto property_socket:sock_file write;
+allow hal_dumpstate_moto servicemanager:binder { call transfer };
+allow hal_dumpstate_moto shell_data_file:file getattr;
+allow hal_dumpstate_moto vendor_logging_prop:file { read getattr map open };
+allow hal_dumpstate_moto vendor_logging_prop:property_service set;
+allow hal_dumpstate_moto vendor_toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

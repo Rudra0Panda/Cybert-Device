@@ -1,0 +1,8 @@
+allow moto_gamemode_app proc_gpufreq:dir { ioctl read getattr lock open watch watch_reads search };
+allow moto_gamemode_app proc_gpufreq:file { ioctl read getattr lock map open watch watch_reads };
+allow moto_gamemode_app proc_gpufreqv2:dir { ioctl read getattr lock open watch watch_reads search };
+allow moto_gamemode_app proc_gpufreqv2:file { ioctl read getattr lock map open watch watch_reads };
+allow moto_gamemode_app sysfs_ged:dir { ioctl read getattr lock open watch watch_reads search };
+allow moto_gamemode_app sysfs_ged:file { ioctl read getattr lock map open watch watch_reads };
+allow moto_gamemode_app sysfs_therm:dir { ioctl read getattr lock open watch watch_reads search };
+allow moto_gamemode_app sysfs_therm:file { ioctl read getattr lock map open watch watch_reads };

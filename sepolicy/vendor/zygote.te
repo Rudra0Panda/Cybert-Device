@@ -1,0 +1,17 @@
+allow zygote gpu_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow zygote gpu_device:dir search;
+allow zygote isolated_app_all:fd use;
+allow zygote oemfs:dir { ioctl read getattr lock open watch watch_reads };
+allow zygote oemfs:file { ioctl read getattr lock map open watch watch_reads };
+allow zygote oemfs:lnk_file { ioctl read getattr lock map open watch watch_reads };
+allow zygote platform_app:fd use;
+allow zygote proc_bootprof:file { ioctl read write getattr lock append map open watch watch_reads };
+allow zygote proc_ged:file { ioctl read write getattr lock append map open watch watch_reads };
+allow zygote proc_uptime:file { ioctl read write getattr lock append map open watch watch_reads };
+allow zygote radio:fd use;
+allow zygote servicemanager:binder call;
+allow zygote sysfs_chipid:file { ioctl read getattr lock map open watch watch_reads };
+allow zygote untrusted_app:fd use;
+allow zygote vendor_hw_gabutton_prop:file { read getattr map open };
+allow zygote vendor_mot_hw_prop:file { read getattr map open };
+dontaudit zygote untrusted_app_all:process ptrace;

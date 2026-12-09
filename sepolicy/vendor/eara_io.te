@@ -1,0 +1,16 @@
+allow eara_io eara_io_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow eara_io eara_io_data_file:fifo_file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow eara_io eara_io_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow eara_io eara_io_exec:file { read getattr map execute open entrypoint };
+allow eara_io init:unix_stream_socket connectto;
+allow eara_io proc_earaio:dir { ioctl read getattr lock open watch watch_reads search };
+allow eara_io proc_earaio:file { ioctl read getattr lock map open watch watch_reads };
+allow eara_io proc_perfmgr:dir { ioctl read getattr lock open watch watch_reads search };
+allow eara_io proc_perfmgr:file { ioctl read getattr lock map open watch watch_reads };
+allow eara_io proc_version:file { ioctl read getattr lock map open watch watch_reads };
+allow eara_io property_socket:sock_file write;
+allow eara_io self:netlink_kobject_uevent_socket { read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow eara_io self:perf_event { open kernel };
+allow eara_io sysfs_boot_mode:file { ioctl read getattr lock map open watch watch_reads };
+allow eara_io vendor_mtk_eara_io_prop:file { read getattr map open };
+allow eara_io vendor_mtk_eara_io_prop:property_service set;

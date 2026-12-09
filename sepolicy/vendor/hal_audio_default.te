@@ -1,0 +1,8 @@
+allow hal_audio_default mot_bt_prop:file { read getattr map open };
+allow hal_audio_default moto_app:binder transfer;
+allow hal_audio_default param_data_file:dir { ioctl read write getattr lock open watch watch_reads add_name remove_name search };
+allow hal_audio_default param_data_file:file { ioctl read write getattr lock append map open watch watch_reads };
+allow hal_audio_default platform_app:binder transfer;
+allow hal_audio_default vendor_mot_audio_fx_prop:file { read getattr map open };
+allow hal_audio_default vendor_mot_dolby_prop:file { read getattr map open };
+allow hal_audio_default vendor_mot_paramfile_prop:file { read getattr map open };

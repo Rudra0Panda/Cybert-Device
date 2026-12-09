@@ -1,0 +1,4 @@
+type ccci_dev, dev_type;
+type hbt_device, dev_type, mlstrustedobject;
+type mcupm_device, dev_type;
+type tll_device, dev_type;

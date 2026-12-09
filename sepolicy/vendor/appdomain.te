@@ -1,0 +1,10 @@
+allow appdomain dri_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow appdomain gpu_device:dir search;
+allow appdomain proc_ged:file { ioctl read write getattr lock append map open watch watch_reads };
+allow appdomain proc_perfmgr:dir search;
+allow appdomain proc_perfmgr:file { ioctl read getattr lock map open watch watch_reads };
+allow appdomain surfaceflinger:fifo_file { ioctl read write getattr lock append map open watch watch_reads };
+allow appdomain vendor_mtk_magt_prop:file { read getattr map open };
+allow appdomain vendor_mtk_sec_video_path_support_prop:file { read getattr map open };
+allow appdomain vendor_mtk_soc_prop:file { read getattr map open };
+allow appdomain vendor_mtk_svp_on_mtee_support_prop:file { read getattr map open };

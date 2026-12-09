@@ -1,0 +1,8 @@
+allow hal_mtk_nvramagent_server hal_mtk_nvramagent_client:binder transfer;
+allow hal_mtk_nvramagent_server hal_mtk_nvramagent_client:binder { call transfer };
+allow hal_mtk_nvramagent_server hal_mtk_nvramagent_client:fd use;
+allow hal_mtk_nvramagent_server hidl_base_hwservice:hwservice_manager add;
+allow hal_mtk_nvramagent_server mtk_hal_nvramagent_hwservice:hwservice_manager { add find };
+allow hal_mtk_nvramagent_server mtk_hal_nvramagent_service:service_manager { add find };
+allow hal_mtk_nvramagent_server servicemanager:binder { call transfer };
+allow hal_mtk_nvramagent_server servicemanager:fd use;

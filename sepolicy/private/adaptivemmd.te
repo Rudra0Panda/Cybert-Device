@@ -1,0 +1,13 @@
+allow adaptivemmd adaptivemmd_exec:file { read getattr map execute open entrypoint };
+allow adaptivemmd proc_buddyinfo:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_kpagecount:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_kpageflags:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_meminfo:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_sys_fs_dentry_state:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_sys_fs_inode_nr:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_sys_vm_compact_memory:file { write lock append map open };
+allow adaptivemmd proc_sys_vm_vfs_cache_pressure:file { ioctl read write getattr lock append map open watch watch_reads };
+allow adaptivemmd proc_vmstat:file { ioctl read getattr lock map open watch watch_reads };
+allow adaptivemmd proc_watermark_boost_factor:file { ioctl read write getattr lock append map open watch watch_reads };
+allow adaptivemmd proc_watermark_scale_factor:file { ioctl read write getattr lock append map open watch watch_reads };
+allow adaptivemmd proc_zoneinfo:file { ioctl read getattr lock map open watch watch_reads };

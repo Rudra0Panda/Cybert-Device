@@ -1,0 +1,17 @@
+allow mmi_bootlog ctl_start_prop:file { read getattr map open };
+allow mmi_bootlog ctl_start_prop:property_service set;
+allow mmi_bootlog init:unix_stream_socket connectto;
+allow mmi_bootlog kernel:system syslog_read;
+allow mmi_bootlog kmsg_device:chr_file { ioctl read write getattr lock append map open watch watch_reads };
+allow mmi_bootlog logcat_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow mmi_bootlog logd:unix_stream_socket connectto;
+allow mmi_bootlog logd_socket:sock_file write;
+allow mmi_bootlog logdr_socket:sock_file write;
+allow mmi_bootlog mmi_bootlog_data_file:dir { ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir };
+allow mmi_bootlog mmi_bootlog_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mmi_bootlog mmi_bootlog_exec:file { read getattr map execute open entrypoint };
+allow mmi_bootlog mnt_product_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow mmi_bootlog property_socket:sock_file write;
+allow mmi_bootlog self:capability sys_nice;
+allow mmi_bootlog shell_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };
+allow mmi_bootlog toolbox_exec:file { ioctl read getattr lock map execute open watch watch_reads execute_no_trans };

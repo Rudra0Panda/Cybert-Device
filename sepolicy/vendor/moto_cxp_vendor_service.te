@@ -1,0 +1,12 @@
+allow moto_cxp_vendor_service init:unix_stream_socket connectto;
+allow moto_cxp_vendor_service moto_cxp_vendor_service_exec:file { read getattr map execute open entrypoint };
+allow moto_cxp_vendor_service property_socket:sock_file write;
+allow moto_cxp_vendor_service vendor_file:file execute_no_trans;
+allow moto_cxp_vendor_service vendor_mot_boot_prop:file { read getattr map open };
+allow moto_cxp_vendor_service vendor_mtk_cxp_vendor_prop:file { read getattr map open };
+allow moto_cxp_vendor_service vendor_mtk_cxp_vendor_prop:property_service set;
+allow moto_cxp_vendor_service vendor_mtk_operator_prop:file { read getattr map open };
+allow moto_cxp_vendor_service vendor_mtk_operator_prop:property_service set;
+allow moto_cxp_vendor_service vendor_mtk_rcs_ua_support_prop:file { read getattr map open };
+allow moto_cxp_vendor_service vendor_mtk_rcs_ua_support_prop:property_service set;
+allow moto_cxp_vendor_service vendor_toolbox_exec:file execute_no_trans;

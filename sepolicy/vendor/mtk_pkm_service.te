@@ -1,0 +1,11 @@
+allow mtk_pkm_service md_monitor_vendor_file:dir { ioctl read getattr lock open watch watch_reads search };
+allow mtk_pkm_service md_monitor_vendor_file:file { ioctl read getattr lock map open watch watch_reads };
+allow mtk_pkm_service mtk_pkm_service_exec:file { read getattr map execute open entrypoint };
+allow mtk_pkm_service self:capability net_raw;
+allow mtk_pkm_service self:packet_socket { ioctl read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow mtk_pkm_service self:udp_socket { ioctl read write create getattr setattr lock append map bind connect getopt setopt shutdown };
+allow mtk_pkm_service system_mtk_init_svc_md_monitor_prop:file { read getattr map open };
+allow mtk_pkm_service vendor_mtk_dmc_prop:file { read getattr map open };
+allow mtk_pkm_service vendor_mtk_ims_eims_pdn_prop:file { read getattr map open };
+allow mtk_pkm_service vendor_mtk_ims_prop:file { read getattr map open };
+allow mtk_pkm_service vendor_mtk_radio_prop:file { read getattr map open };

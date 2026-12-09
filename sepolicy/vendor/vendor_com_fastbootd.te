@@ -1,0 +1,9 @@
+allow vendor_com_fastbootd functionfs:dir { ioctl read getattr lock open watch watch_reads search };
+allow vendor_com_fastbootd functionfs:file { ioctl read write getattr lock append map open watch watch_reads };
+allow vendor_com_fastbootd init:unix_stream_socket connectto;
+allow vendor_com_fastbootd powerctl_prop:file { read getattr map open };
+allow vendor_com_fastbootd powerctl_prop:property_service set;
+allow vendor_com_fastbootd property_socket:sock_file write;
+allow vendor_com_fastbootd vendor_com_fastbootd_exec:file { read getattr map execute open entrypoint };
+allow vendor_com_fastbootd vendor_mtk_usb_prop:file { read getattr map open };
+allow vendor_com_fastbootd vendor_mtk_usb_prop:property_service set;

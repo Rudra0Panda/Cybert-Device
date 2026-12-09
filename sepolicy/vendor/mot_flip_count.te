@@ -1,0 +1,9 @@
+allow mot_flip_count init:unix_stream_socket connectto;
+allow mot_flip_count input_device:chr_file { ioctl read getattr lock map open watch watch_reads };
+allow mot_flip_count input_device:dir { ioctl read getattr lock open watch watch_reads search };
+allow mot_flip_count mot_flip_count_exec:file { read getattr map execute open entrypoint };
+allow mot_flip_count persist_data_file:dir search;
+allow mot_flip_count persist_data_file:file { ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads };
+allow mot_flip_count property_socket:sock_file write;
+allow mot_flip_count vendor_sensors_prop:file { read getattr map open };
+allow mot_flip_count vendor_sensors_prop:property_service set;

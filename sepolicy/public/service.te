@@ -1,0 +1,7 @@
+type hal_mot_tcmd_aidl_service, protected_service, service_manager_type;
+type mot_app_service, service_manager_type;
+type mot_bgproc_service, service_manager_type;
+type mot_networkstats_service, service_manager_type;
+type mot_panel_service, service_manager_type, system_server_service;
+type mot_radio_service, service_manager_type;
+type mot_system_service, service_manager_type, system_server_service;
